@@ -1,0 +1,8 @@
+{
+  "name": "Beta Edition of Poodle Ride Adventure - Past Experiments",
+  "description": "This is a past experiment of this beta copy of this game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
