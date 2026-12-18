@@ -1,0 +1,2 @@
+/** ABIGAIL GEOMETRY ANIMATIONS */
+export const ABIGAIL_GEOMETRY = {};

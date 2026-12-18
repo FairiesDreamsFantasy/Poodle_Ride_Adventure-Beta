@@ -1,6 +1,6 @@
-import { Direction, GameState } from '../../../../../Logic/Core/Types';
-import { AREA_DIMENSIONS } from '../../../../../Logic/Core/Constants';
-import { TransitionResult } from '../../../../../Logic/Engine/Transitions';
+import { Direction, GameState } from '../../../../../System/Logic/Core/Types';
+import { AREA_DIMENSIONS } from '../../../../../System/Logic/Core/Constants';
+import { TransitionResult } from '../../../../../System/Logic/Engine/Transitions';
 import { WEST_ARCH_Y_MIN, WEST_ARCH_Y_MAX, EAST_ARCH_Y_MIN, EAST_ARCH_Y_MAX } from '../../../1st_Floor/Meditation_Halls_Library/LibraryConstants';
 
 export const handleMeditationHallLibraryTransitions = (

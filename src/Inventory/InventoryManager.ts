@@ -1,5 +1,5 @@
-import { GameState } from '../Logic/Core/Types';
-import { InventoryItem } from '../Logic/Inventory/InventoryLogic';
+import { GameState } from '../System/Logic/Core/Types';
+import { InventoryItem } from '../System/Logic/Inventory/InventoryLogic';
 
 export function addItemToInventory(state: GameState, item: Omit<InventoryItem, 'quantity'>): GameState {
   const existingItemIndex = state.inventory.items.findIndex(i => i.id === item.id);

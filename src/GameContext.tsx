@@ -16,8 +16,16 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const synth = window.speechSynthesis;
 
   const speak = (text: string) => {
+    if (!synth) return;
     synth.cancel();
     const utterance = new SpeechSynthesisUtterance(text);
+    
+    // Choose a default voice
+    const voices = synth.getVoices();
+    const voice = voices.find(v => v.lang.startsWith('en')) || voices[0];
+    if (voice) utterance.voice = voice;
+    
+    if (synth.paused) synth.resume();
     synth.speak(utterance);
   };
 

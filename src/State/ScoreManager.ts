@@ -1,4 +1,4 @@
-import { GameState } from '../Logic/Engine/GameLogic';
+import { GameState } from '../System/Logic/Engine/GameLogic';
 
 export function calculateObstaclePoints(type: 'Bush' | 'Rock' | 'Wheat'): number {
   switch (type) {

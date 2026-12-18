@@ -1,5 +1,5 @@
 import React from 'react';
-import { AREA_DIMENSIONS } from '../../../../../../Logic/Core/Constants/Dimensions';
+import { AREA_DIMENSIONS } from '../../../../../../System/Logic/Core/Constants/Dimensions';
 
 interface AllisonsStoreRendererProps {
   ctx: CanvasRenderingContext2D;

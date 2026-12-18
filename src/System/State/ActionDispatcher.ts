@@ -1,5 +1,5 @@
 import { GameState } from '../InputTypes';
-import { Area } from '../../Logic/Core/Types/Areas';
+import { Area } from '../Logic/Core/Types/Areas';
 
 /**
  * ActionDispatcher handles standardized state transitions.

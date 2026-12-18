@@ -1,4 +1,4 @@
-import { AREA_DIMENSIONS, GRID_SIZE } from '../../../../../../Logic/Core/Constants';
+import { AREA_DIMENSIONS, GRID_SIZE } from '../../../../../../System/Logic/Core/Constants';
 
 export interface CollisionResult {
   isBlocked: boolean;

@@ -1,0 +1,2 @@
+/** ABIGAIL ANIMATIONS GENERAL */
+export const ABIGAIL_ANIM_GENERAL = {};

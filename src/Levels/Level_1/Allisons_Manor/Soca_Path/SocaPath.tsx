@@ -1,4 +1,4 @@
-import { GameState } from '../../../../Logic/Engine/GameLogic';
+import { GameState } from '../../../../System/Logic/Engine/GameLogic';
 
 export function drawSocaPath(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number) {
   // Rad Racer style pseudo-3D rendering on 2D canvas

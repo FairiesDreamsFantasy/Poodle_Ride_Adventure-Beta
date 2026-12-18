@@ -1,0 +1,2 @@
+/** ABIGAIL GENERAL DATA */
+export const ABIGAIL_GENERAL = {};

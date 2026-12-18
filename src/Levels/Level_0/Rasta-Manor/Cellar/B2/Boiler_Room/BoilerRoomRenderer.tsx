@@ -1,4 +1,4 @@
-import { GameState } from '../../../../../../Logic/Engine/GameLogic';
+import { GameState } from '../../../../../../System/Logic/Engine/GameLogic';
 import { BOILER_WIDTH, BOILER_HEIGHT, ELECTRIC_BOILER_X, ELECTRIC_BOILER_Y, BOILER_WALL_THICKNESS } from './BoilerRoomConstants';
 
 /**

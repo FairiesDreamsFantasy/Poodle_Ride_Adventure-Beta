@@ -1,0 +1,2 @@
+/** ABIGAIL PATTERN PALETTE */
+export const ABIGAIL_PATTERNS = {};

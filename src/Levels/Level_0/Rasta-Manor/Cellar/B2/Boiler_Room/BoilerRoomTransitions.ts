@@ -1,5 +1,5 @@
-import { Direction, GameState } from '../../../../../../Logic/Engine/GameLogic';
-import { TransitionResult } from '../../../../../../Logic/Engine/Transitions';
+import { Direction, GameState } from '../../../../../../System/Logic/Engine/GameLogic';
+import { TransitionResult } from '../../../../../../System/Logic/Engine/Transitions';
 import { BOILER_WIDTH, BOILER_HEIGHT, BOILER_WALL_THICKNESS, GATE_X, GATE_WIDTH } from './BoilerRoomConstants';
 
 export const handleBoilerRoomTransitions = (

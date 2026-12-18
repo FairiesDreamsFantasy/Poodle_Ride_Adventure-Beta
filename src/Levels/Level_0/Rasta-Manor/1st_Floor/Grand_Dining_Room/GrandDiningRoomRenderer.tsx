@@ -1,5 +1,5 @@
-import { GameState, AREA_DIMENSIONS } from '../../../../../Logic/Engine/GameLogic';
-import { drawDiningRampEffect } from '../../../../../Algorithms/Graphical_Algorithms/Tarsis_Effects/TarsisEffectsList';
+import { GameState, AREA_DIMENSIONS } from '../../../../../System/Logic/Engine/GameLogic';
+import { drawDiningRampEffect } from '../../../../../System/Algorithms/Graphical_Algorithms/Tarsis_Effects/TarsisEffectsList';
 
 /**
  * GRAND DINING ROOM RENDERER

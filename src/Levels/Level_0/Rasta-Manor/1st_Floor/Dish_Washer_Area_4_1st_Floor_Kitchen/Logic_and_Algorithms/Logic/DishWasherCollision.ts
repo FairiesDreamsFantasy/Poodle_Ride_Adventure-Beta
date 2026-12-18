@@ -1,5 +1,5 @@
-import { AREA_DIMENSIONS } from "../../../../../../../Logic/Core/Constants";
-import { DISHWASHER_DESCRIPTIONS } from "../../../../../../../Description_List/D/DishWasher";
+import { AREA_DIMENSIONS } from "../../../../../../../System/Logic/Core/Constants";
+import { DISHWASHER_DESCRIPTIONS } from "../../../../../../../System/Sound/Description_List/D/DishWasher";
 
 export function handleDishWasherCollision(nextX: number, nextY: number) {
   let isBlocked = false;

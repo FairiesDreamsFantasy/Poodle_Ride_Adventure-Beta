@@ -1,5 +1,5 @@
-import { GameState } from '../../../../../../Logic/Core/Types';
-import { drawAlvita } from '../../../../../../Characters/Alvita/AlvitaRenderer';
+import { GameState } from '../../../../../../System/Logic/Core/Types';
+import { drawAlvita } from '../../../../../../Characters/Horses/Alvita/AlvitaRenderer';
 
 /**
  * Renders Pablo's Pony Ride Field course.

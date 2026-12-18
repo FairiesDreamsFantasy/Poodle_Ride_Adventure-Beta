@@ -1,6 +1,6 @@
-import { GameState, AREA_DIMENSIONS, GRID_SIZE } from '../../../../../Logic/Engine/GameLogic';
-import { TILES } from '../../../../../Building_Blocks/BlocksConstants';
-import { drawFloorTiling } from '../../../../../Rendering/BuildingBlockRenderer';
+import { GameState, AREA_DIMENSIONS, GRID_SIZE } from '../../../../../System/Logic/Engine/GameLogic';
+import { TILES } from '../../../../../System/Building_Blocks/BlocksConstants';
+import { drawFloorTiling } from '../../../../../System/Visuals/Rendering/BuildingBlockRenderer';
 
 export function drawRuggedPlayField(ctx: CanvasRenderingContext2D, width: number, height: number, horizon: number, state: GameState) {
   const currentDims = AREA_DIMENSIONS[state.area] || { width: GRID_SIZE, height: GRID_SIZE };

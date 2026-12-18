@@ -1,9 +1,9 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
-import { POODLE_CORE, GAME_CORE_FEATURES } from './Characters/Primary_Characters/Abigay_Rose_Kone/PoodleCore';
-import { drawPoodleRiderView } from './Characters/Primary_Characters/Abigay_Rose_Kone/Animations/PoodleRenderer';
-import { drawPoodlePOV } from './Characters/Primary_Characters/Fairy-Rider/Animations/RiderRenderer';
+import { POODLE_CORE, GAME_CORE_FEATURES } from './Characters/Poodles/Abigay_Rose_Kone/PoodleCore';
+import { drawPoodleRiderView } from './Characters/Poodles/Abigay_Rose_Kone/Animations/PoodleRenderer';
+import { drawPoodlePOV } from './Characters/Riders/Fairy-Rider/Animations/RiderRenderer';
 
 const CreditsModal = ({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) => {
   return (
@@ -90,9 +90,10 @@ const CreditsModal = ({ isOpen, onClose }: { isOpen: boolean; onClose: () => voi
   );
 };
 
-export const PoodleLandingPage = ({ onStart, onBack, onOpenKeyboardModal, isExternalModalOpen }: { onStart: (viewMode: 'Rider' | 'POV') => void, onBack?: () => void, onOpenKeyboardModal: () => void, isExternalModalOpen?: boolean }) => {
+export const PoodleLandingPage = ({ onStart, onBack, onOpenKeyboardModal, onOpenSettings, isExternalModalOpen }: { onStart: (viewMode: 'Rider' | 'POV', rider?: 'Fairy-Rider' | 'Philip') => void, onBack?: () => void, onOpenKeyboardModal: () => void, onOpenSettings: () => void, isExternalModalOpen?: boolean }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [viewMode, setViewMode] = useState<'Rider' | 'POV'>('Rider');
+  const [rider, setRider] = useState<'Fairy-Rider' | 'Philip'>('Fairy-Rider');
   const [isCreditsOpen, setIsCreditsOpen] = useState(false);
 
   const testSpeakerSettings = async () => {
@@ -133,7 +134,24 @@ export const PoodleLandingPage = ({ onStart, onBack, onOpenKeyboardModal, isExte
     if (!ctx) return;
     
     let animationFrameId: number;
+    let lastTime = 0;
     const render = (time: number) => {
+      // Completely halt drawing when the tab is out of sight (hidden/minimized)
+      if (document.visibilityState === 'hidden') {
+        animationFrameId = requestAnimationFrame(render);
+        return;
+      }
+
+      // Throttle the static preview to 30 FPS (15 FPS when blurred/unfocused) to keep the system cool and silent
+      const isFocused = document.hasFocus();
+      const targetFPS = isFocused ? 30 : 15;
+      const interval = 1000 / targetFPS;
+      if (time - lastTime < interval) {
+        animationFrameId = requestAnimationFrame(render);
+        return;
+      }
+      lastTime = time;
+
       ctx.fillStyle = '#050505';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
       
@@ -157,7 +175,7 @@ export const PoodleLandingPage = ({ onStart, onBack, onOpenKeyboardModal, isExte
     >
       <header id="Header" className="text-center mb-8">
         <h1 className="text-5xl md:text-7xl font-black text-pink-500 uppercase italic leading-none tracking-tighter">
-          Poodle Ride<br/>Adventure
+          Beta Edition Of:<br/>Poodle Ride<br/>Adventure
         </h1>
       </header>
 
@@ -435,7 +453,7 @@ export const PoodleLandingPage = ({ onStart, onBack, onOpenKeyboardModal, isExte
           </p>
         </div>
         
-        <p className="text-stone-500 font-mono text-sm">Version: 0.9.8</p>
+        <p className="text-stone-500 font-mono text-sm">Version: 1.1 Beta</p>
         
         <div 
           className="mt-4 p-4 border-2 border-stone-800 rounded-lg flex items-center gap-4 bg-stone-900/30"
@@ -454,12 +472,34 @@ export const PoodleLandingPage = ({ onStart, onBack, onOpenKeyboardModal, isExte
         </div>
         
         <div className="flex flex-wrap gap-4 justify-center py-8">
-          <button 
-            onClick={() => onStart(viewMode)}
-            className="px-10 py-4 bg-pink-600 hover:bg-pink-500 text-white rounded-full font-bold text-xl transition-all shadow-lg shadow-pink-600/20 active:scale-95"
-          >
-            Start Game
-          </button>
+          <div className="flex flex-col gap-4 items-center">
+            <div className="flex gap-4 p-2 bg-stone-900 rounded-2xl border border-white/10 mb-2">
+              <button 
+                onClick={() => setRider('Fairy-Rider')}
+                className={`px-6 py-2 rounded-xl text-sm font-bold transition-all ${rider === 'Fairy-Rider' ? 'bg-pink-600 text-white shadow-lg' : 'bg-stone-800 text-stone-400 hover:bg-stone-750'}`}
+              >
+                Fairy-Rider
+              </button>
+              <button 
+                onClick={() => setRider('Philip')}
+                className={`px-6 py-2 rounded-xl text-sm font-bold transition-all ${rider === 'Philip' ? 'bg-red-600 text-white shadow-lg' : 'bg-stone-800 text-stone-400 hover:bg-stone-750'}`}
+              >
+                Philip
+              </button>
+            </div>
+            <button 
+              onClick={() => onStart(viewMode, rider)}
+              className="px-10 py-4 bg-pink-600 hover:bg-pink-500 text-white rounded-full font-bold text-xl transition-all shadow-lg shadow-pink-600/20 active:scale-95"
+            >
+              Start Game as {rider}
+            </button>
+            <button 
+              onClick={onOpenSettings}
+              className="px-10 py-4 bg-zinc-800 hover:bg-zinc-700 text-white rounded-full font-bold text-xl transition-all shadow-lg shadow-zinc-800/20 active:scale-95 text-center border border-emerald-500/20"
+            >
+              Settings
+            </button>
+          </div>
           <div className="flex flex-col gap-4">
             <button 
               onClick={testSpeakerSettings}

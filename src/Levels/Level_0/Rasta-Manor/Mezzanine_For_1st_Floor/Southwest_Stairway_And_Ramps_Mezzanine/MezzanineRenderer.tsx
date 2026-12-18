@@ -1,4 +1,4 @@
-import { GameState } from '../../../../../Logic/Engine/GameLogic';
+import { GameState } from '../../../../../System/Logic/Engine/GameLogic';
 import { MEZZANINE_WIDTH, MEZZANINE_HEIGHT, ELEVATOR_X_MIN, ELEVATOR_Y_MIN } from './MezzanineConstants';
 
 export function drawMezzanineStairwayAndRamps(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number) {

@@ -1,6 +1,6 @@
-import { Direction, GameState } from '../../../../../Logic/Core/Types';
-import { AREA_DIMENSIONS } from '../../../../../Logic/Core/Constants';
-import { TransitionResult } from '../../../../../Logic/Engine/Transitions';
+import { Direction, GameState } from '../../../../../System/Logic/Core/Types';
+import { AREA_DIMENSIONS } from '../../../../../System/Logic/Core/Constants';
+import { TransitionResult } from '../../../../../System/Logic/Engine/Transitions';
 import { TO_GYM_X, TO_GYM_Y_MIN, TO_GYM_Y_MAX, TO_WEST_X, TO_WEST_Y_MIN, TO_WEST_Y_MAX } from '../../../1st_Floor/Narrow_Dressage_Gym/DressageConstants';
 
 export const handleDressageTransitions = (

@@ -1,4 +1,4 @@
-import { ART_DESCRIPTIONS } from '../../Description_List/A/Art';
+import { ART_DESCRIPTIONS } from '../../System/Sound/Description_List/A/Art';
 
 export const MIRROR = {
   wall: "West",

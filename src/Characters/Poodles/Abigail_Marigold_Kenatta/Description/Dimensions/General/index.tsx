@@ -1,0 +1,2 @@
+/** ABIGAIL DIMENSIONS GENERAL */
+export const ABIGAIL_DIM_GENERAL = {};

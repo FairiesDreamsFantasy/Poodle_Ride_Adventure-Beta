@@ -1,5 +1,5 @@
-import { Direction, GameState } from '../../../Logic/Core/Types';
-import { TransitionResult } from '../../../Logic/Engine/Transitions';
+import { Direction, GameState } from '../../../System/Logic/Core/Types';
+import { TransitionResult } from '../../../System/Logic/Engine/Transitions';
 import { handleMeditationHallTransitions } from './Handlers/M/MeditationHallTransitions';
 import { handleMeditationHallLibraryTransitions } from './Handlers/M/MeditationHallLibraryTransitions';
 import { handleFoyerTransitions } from './Handlers/F/FoyerTransitions';

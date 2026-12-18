@@ -1,4 +1,4 @@
-import { Obstacle } from '../../../Logic/Engine/Obstacles';
+import { Obstacle } from '../../../System/Logic/Engine/Obstacles';
 
 export const ALLISONS_FENCE: Obstacle = {
   id: 'allisons_manor_fence',

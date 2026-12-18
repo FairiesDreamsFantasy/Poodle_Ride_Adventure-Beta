@@ -6,7 +6,7 @@
 - Levels/
 - Logic/
 - Objects/
-- Sound/
-- Visuals/
+- System/Sound/
+- System/Visuals/
 - Text_Manager/
-- Play_Area/PoodleRideAdventure.tsx
+- System/UI/Play_Area/PoodleRideAdventure.tsx

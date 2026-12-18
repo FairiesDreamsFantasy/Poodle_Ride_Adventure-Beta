@@ -1,5 +1,5 @@
-import { Direction } from '../../../../../Logic/Engine/GameLogic';
-import { TransitionResult } from '../../../../../Logic/Engine/Transitions';
+import { Direction } from '../../../../../System/Logic/Engine/GameLogic';
+import { TransitionResult } from '../../../../../System/Logic/Engine/Transitions';
 
 export const handleCellarTransitions = (
   gridX: number,

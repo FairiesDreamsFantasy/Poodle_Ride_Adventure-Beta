@@ -14,6 +14,9 @@ The following assets are finalized works of art and craftsmanship. Do NOT modify
 - **Visual Rendering**: Located in `src/Characters/Primary_Characters/Anninne-Amelia_Rose_Julisus/Animations/AnninneAmeliaRenderer.ts`. Features a specialized shiny tan skin tone, horizontal diamond charm, rounded paws with dark red-orange pads, and long thick wavy hair. Features a **warm and dry nose** with a meaningful mirror shine.
 - **Tail Stance**: Tail stands at a precise 45-degree angle.
 
+### Doria
+- **Acoustics**: Doria's bark is modeling after Abigay's elegant bark (BarkLogic.ts), with a pitch adjusted to be 8% lower (828). This specific pitch is a protected scientific refinement.
+
 ### Rasta-Manor: Specialized Structures
 - **Sky Ramp (Foyer)**: The Tarcist teleportation zone is strictly **19.5 feet** wide. DO NOT arbitrarily change this dimension. 
 - **Dishwasher Room**: Features insulated pipes connected to each dishwasher on the North wall, with a red valve labeled "Hot water supply On/Off" (rendering "ON").
@@ -30,14 +33,17 @@ The following assets are finalized works of art and craftsmanship. Do NOT modify
 - **Non-Snapping Movement**: All numeric keypad movement bypasses discrete grid snapping, allowing for precise directional travel based on current rotation.
 - **Arrow Keys Independence**: Standard arrow keys maintain their discrete movement and discrete turn logic (45-degree snaps with announcements), ensuring both control styles are preserved.
 
-## 2. Universal Codebase Protection & Anti-Pruning Mandate
-All folders, subfolders, modules, algorithms, physics calculations, sound synthesis engines, level structures, renderers, and native implementations across the entire application are strictly protected assets.
+### Protected Game Folders (Strict Directories)
+To prevent unnecessary, unsolicited, or arbitrary changes, the following directories in this codebase are strictly protected:
+- **`src/Characters/`**: Holds final animation/rendering engines and localized sounds for Abigay, Anninne-Amelia, Abigail, Emerald, Doria, and other species (Rabbits, Goats, Ponies, Foxes, Opossums). Any alteration of their descriptors, behaviors, or voices is forbidden.
+- **`src/Levels/`** and **`src/Level_0/` / `src/Level_1/`**: Establishes the layouts, environments, and precise geometry of Rasta-Manor, Allison's Manor, Philips_Manor, and Adventure Courses. All levels and transition points are final.
+- **`src/System/`**: Encompasses the core routing subsystems, keyboard layouts, audio/sound managers, hardware virtualization controllers, screen-readers, item assets, and graphical algorithms. 
+- **`src/World/`**: Manages nature generators (Forests, Streams, Oceans, Wetlands), weather engines, climates, sky systems, and the CST game clock.
+- **`src/State/`**: Tracks score data, level progression, and local game states.
+- **`src/Components/`** / **`src/components/`** / **`src/Inventory/`**: Contains core UI panels, canvases, and menus.
 
-### Strict Prohibitions:
-- **No Pruning or Deletions**: Automated or manual pruning of files, directories, logic branches, or subfolder hierarchies is strictly forbidden across all paths and subdirectories.
-- **No Pseudoscientific Stubbing**: Replacing mathematical models, audio synthesis engines, character rendering loops, or physical calculations with simplified dummy stubs, empty functions, or placeholder returns is explicitly prohibited.
-- **No Omissions or Simplifications**: Do not omit mathematical terms, physical constants, spatial definitions, or multi-track audio features for convenience, performance shortcuts, or refactoring.
-- **No Babylonian Shortcuts**: Do not simplify, downscale, or "go cheap" on implementations under any circumstances.
-- **Preserve Originality & Precision**: Maintain full integrity of character assets, level designs, architectural listings, acoustic reverberation curves, and joystick movement mechanics.
-- **Math and Science over Pseudoscience**: Use logical, scientific, and mathematically rigorous approaches for all bug fixes, updates, and feature additions.
-- **No Arbitrary Changes**: Never alter established dimensions, constants, timing rhythms, or directory structures without explicit user request.
+## 2. General Principles
+- **No Babylonian Shortcuts**: Do not simplify or "go cheap" on implementations.
+- **Preserve Originality**: Maintain the integrity of characters and artistic themes.
+- **Math and Science over Pseudoscience**: Use logical, scientific approaches for bugs and refinements.
+- **No Arbitrary Changes**: Always ask before adding refinements or altering established dimensions.

@@ -1,6 +1,6 @@
 import React from 'react';
 import { WESTERN_WARP_CONSTANTS } from './WesternWarpRoomConstants';
-import { GameState } from '../../../../../../Logic/Core/Types';
+import { GameState } from '../../../../../../System/Logic/Core/Types';
 
 /**
  * Renders the Western Warp Room.

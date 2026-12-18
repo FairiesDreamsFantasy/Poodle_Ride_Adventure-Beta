@@ -1,6 +1,6 @@
-import { Direction } from '../../../../../../Logic/Core/Types';
-import { TransitionResult } from '../../../../../../Logic/Engine/Transitions';
-import { isEastward } from '../../../../../../Logic/Core/Utils/Direction';
+import { Direction } from '../../../../../../System/Logic/Core/Types';
+import { TransitionResult } from '../../../../../../System/Logic/Engine/Transitions';
+import { isEastward } from '../../../../../../System/Logic/Core/Utils/Direction';
 
 export const handleEastArchwayTransitions = (
   direction: Direction,

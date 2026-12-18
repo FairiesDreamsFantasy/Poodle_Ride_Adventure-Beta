@@ -1,5 +1,5 @@
-import { Direction, GameState } from '../../../../../Logic/Core/Types';
-import { TransitionResult } from '../../../../../Logic/Engine/Transitions';
+import { Direction, GameState } from '../../../../../System/Logic/Core/Types';
+import { TransitionResult } from '../../../../../System/Logic/Engine/Transitions';
 import { SPECTATOR_WIDTH, SPECTATOR_HEIGHT, WALKWAY_WIDTH, BENCH_WIDTH, TO_MEZZANINE_X_MIN, TO_MEZZANINE_X_MAX, TO_MEZZANINE_Y, TO_WEST_COMMUNAL_X_MIN, TO_WEST_COMMUNAL_X_MAX, TO_WEST_COMMUNAL_Y } from './SpectatorAreaConstants';
 
 export const handleSpectatorAreaTransitions = (

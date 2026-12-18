@@ -5,19 +5,25 @@ import { GameState } from '../InputTypes';
  * validating state integrity, and identifying runtime issues.
  */
 export class DiagnosticManager {
+  public static showDiagnostics = false;
   private static logs: string[] = [];
-  private static maxLogs = 2000;
+  private static maxLogs = 300;
   private static frameTimes: number[] = [];
   
   /**
    * Logs a system event with a timestamp.
    */
   static log(message: string, type: 'info' | 'warning' | 'error' | 'movement' | 'collision' | 'graphics' | 'interaction' = 'info') {
+    // If diagnostics are disabled and this is not an error/warning, skip immediately to prevent CPU/RAM overhead
+    if (!this.showDiagnostics && type !== 'error' && type !== 'warning') {
+      return;
+    }
+
     const timestamp = new Date().toISOString();
     const logEntry = `[${timestamp}] [${type.toUpperCase()}] ${message}`;
     this.logs.push(logEntry);
     
-    // Keep a large historical buffer
+    // Keep a reasonable historical buffer
     if (this.logs.length > this.maxLogs) {
        this.logs.shift();
     }

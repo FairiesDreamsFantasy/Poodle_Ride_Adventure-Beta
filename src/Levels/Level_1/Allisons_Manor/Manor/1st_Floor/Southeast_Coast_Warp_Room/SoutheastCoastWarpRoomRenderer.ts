@@ -1,4 +1,4 @@
-import { GameState } from '../../../../../../Logic/Core/Types';
+import { GameState } from '../../../../../../System/Logic/Core/Types';
 import { SOUTHEAST_COAST_WARP_ROOM_CONSTANTS as C } from './SoutheastCoastWarpRoomConstants';
 
 /**

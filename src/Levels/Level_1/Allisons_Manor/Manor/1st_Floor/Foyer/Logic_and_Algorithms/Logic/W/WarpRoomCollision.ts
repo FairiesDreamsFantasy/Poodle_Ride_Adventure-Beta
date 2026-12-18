@@ -1,7 +1,7 @@
 
-import { CollisionResult } from '../../../../../../../../../Logic/Engine/C/Collision';
-import { GameState } from '../../../../../../../../../Logic/Core/Types';
-import { AREA_DIMENSIONS } from '../../../../../../../../../Logic/Core/Constants';
+import { CollisionResult } from '../../../../../../../../../System/Logic/Engine/C/Collision';
+import { GameState } from '../../../../../../../../../System/Logic/Core/Types';
+import { AREA_DIMENSIONS } from '../../../../../../../../../System/Logic/Core/Constants';
 
 /**
  * Allison's Manor Warp Room Collision Logic

@@ -1,0 +1,2 @@
+/** ABIGAIL TEXTURE PALETTE */
+export const ABIGAIL_TEXTURES = {};

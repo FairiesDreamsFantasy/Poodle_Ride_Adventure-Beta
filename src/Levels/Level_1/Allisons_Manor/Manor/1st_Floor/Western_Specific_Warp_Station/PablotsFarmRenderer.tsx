@@ -1,4 +1,4 @@
-import { GameState } from '../../../../../../Logic/Core/Types';
+import { GameState } from '../../../../../../System/Logic/Core/Types';
 
 /**
  * Renders Pablo's Farm (Exploration Area).

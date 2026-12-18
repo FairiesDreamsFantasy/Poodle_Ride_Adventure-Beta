@@ -1,4 +1,4 @@
-import { GameState } from '../../../../../Logic/Engine/GameLogic';
+import { GameState } from '../../../../../System/Logic/Engine/GameLogic';
 
 export function drawDishWasher(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number) {
   const horizon = height / 2;

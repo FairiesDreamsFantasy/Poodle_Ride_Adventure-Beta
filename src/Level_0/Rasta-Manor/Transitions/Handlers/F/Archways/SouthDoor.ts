@@ -1,7 +1,7 @@
-import { Direction } from '../../../../../../Logic/Core/Types';
-import { AREA_DIMENSIONS } from '../../../../../../Logic/Core/Constants';
-import { TransitionResult } from '../../../../../../Logic/Engine/Transitions';
-import { isSouthward } from '../../../../../../Logic/Core/Utils/Direction';
+import { Direction } from '../../../../../../System/Logic/Core/Types';
+import { AREA_DIMENSIONS } from '../../../../../../System/Logic/Core/Constants';
+import { TransitionResult } from '../../../../../../System/Logic/Engine/Transitions';
+import { isSouthward } from '../../../../../../System/Logic/Core/Utils/Direction';
 
 export const handleSouthDoorTransition = (
   direction: Direction,

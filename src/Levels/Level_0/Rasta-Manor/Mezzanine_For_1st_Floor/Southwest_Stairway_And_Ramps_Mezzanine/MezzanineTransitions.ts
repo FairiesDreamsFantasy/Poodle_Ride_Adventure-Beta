@@ -1,5 +1,5 @@
-import { Direction, GameState } from '../../../../../Logic/Core/Types';
-import { TransitionResult } from '../../../../../Logic/Engine/Transitions';
+import { Direction, GameState } from '../../../../../System/Logic/Core/Types';
+import { TransitionResult } from '../../../../../System/Logic/Engine/Transitions';
 
 export const handleMezzanineTransitions = (
   gridX: number,

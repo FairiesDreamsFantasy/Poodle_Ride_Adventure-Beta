@@ -1,4 +1,4 @@
-import { Direction } from '../../Logic/Engine/GameLogic';
+import { Direction } from '../../System/Logic/Engine/GameLogic';
 
 export interface PathSegment {
   name: string;

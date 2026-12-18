@@ -1,7 +1,7 @@
 import { Direction } from '../../../../../../../types';
-import { GameState } from '../../../../../../../Logic/Engine/GameLogic';
-import { AREA_DIMENSIONS } from '../../../../../../../Logic/Core/Constants';
-import { RUGGED_PLAY_FIELD_DESCRIPTIONS } from '../../../../../../../Description_List/R/RuggedPlayField';
+import { GameState } from '../../../../../../../System/Logic/Engine/GameLogic';
+import { AREA_DIMENSIONS } from '../../../../../../../System/Logic/Core/Constants';
+import { RUGGED_PLAY_FIELD_DESCRIPTIONS } from '../../../../../../../System/Sound/Description_List/R/RuggedPlayField';
 
 export function handleRuggedPlayFieldCollision(
   gridX: number,

@@ -1,5 +1,5 @@
-import { AREA_DIMENSIONS } from '../../../../../../../Logic/Core/Constants';
-import { GRAND_PLAYGROUND_OBSTACLES } from '../../../../../../../Logic/Engine/O/Obstacles';
+import { AREA_DIMENSIONS } from '../../../../../../../System/Logic/Core/Constants';
+import { GRAND_PLAYGROUND_OBSTACLES } from '../../../../../../../System/Logic/Engine/O/Obstacles';
 
 export function handleTheGrandPlaygroundCollision(
   gridX: number,

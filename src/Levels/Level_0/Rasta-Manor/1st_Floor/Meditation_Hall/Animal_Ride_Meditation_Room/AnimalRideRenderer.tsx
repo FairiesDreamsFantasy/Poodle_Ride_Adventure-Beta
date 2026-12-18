@@ -1,4 +1,4 @@
-import { GameState } from '../../../../../../Logic/Core/Types';
+import { GameState } from '../../../../../../System/Logic/Core/Types';
 
 export function drawAnimalRideMeditationRoom(ctx: CanvasRenderingContext2D, width: number, height: number, horizon: number, state: GameState) {
   // Floor

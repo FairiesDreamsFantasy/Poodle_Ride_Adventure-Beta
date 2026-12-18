@@ -1,4 +1,4 @@
-import { GameState } from '../../../../Logic/Core/Types';
+import { GameState } from '../../../../System/Logic/Core/Types';
 
 export function drawAllisonsManorPorch(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number) {
   // Draw vast white porch

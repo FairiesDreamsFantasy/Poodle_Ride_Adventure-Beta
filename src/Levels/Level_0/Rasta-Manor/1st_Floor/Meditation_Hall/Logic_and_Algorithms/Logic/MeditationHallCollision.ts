@@ -1,7 +1,7 @@
 import { Direction } from '../../../../../../../types';
-import { GameState } from '../../../../../../../Logic/Engine/GameLogic';
-import { AREA_DIMENSIONS } from '../../../../../../../Logic/Core/Constants';
-import { MEDITATION_HALL_DESCRIPTIONS } from '../../../../../../../Description_List/M/MeditationHall';
+import { GameState } from '../../../../../../../System/Logic/Engine/GameLogic';
+import { AREA_DIMENSIONS } from '../../../../../../../System/Logic/Core/Constants';
+import { MEDITATION_HALL_DESCRIPTIONS } from '../../../../../../../System/Sound/Description_List/M/MeditationHall';
 
 export function handleMeditationHallCollision(
   nextX: number,

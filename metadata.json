@@ -1,6 +1,6 @@
 {
-  "name": "Beta Edition of Poodle Ride Adventure - Past Experiments",
-  "description": "This is a past experiment of this beta copy of this game.",
+  "name": "Migrated Beta Edition of Poodle Ride Adventure - Backed",
+  "description": "A blind-accessible adventure game promoting an adventure as you ride a poodle. (beta edition)",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

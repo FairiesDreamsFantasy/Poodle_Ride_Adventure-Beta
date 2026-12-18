@@ -1,4 +1,4 @@
-import { GameState, AREA_DIMENSIONS } from '../../../../../Logic/Engine/GameLogic';
+import { GameState, AREA_DIMENSIONS } from '../../../../../System/Logic/Engine/GameLogic';
 
 /**
  * GRAND BALLROOM RENDERER

@@ -1,5 +1,5 @@
-import { GameState } from '../../../../Logic/Engine/GameLogic';
-import { AREA_DIMENSIONS } from '../../../../Logic/Core/Constants';
+import { GameState } from '../../../../System/Logic/Engine/GameLogic';
+import { AREA_DIMENSIONS } from '../../../../System/Logic/Core/Constants';
 
 export function drawManorPath(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number, side: 'East' | 'West') {
   const horizon = height / 2;

@@ -1,6 +1,6 @@
-import { GameState } from '../../../../../Logic/Engine/GameLogic';
-import { TILES, WALL_PANELS } from '../../../../../Building_Blocks/BlocksConstants';
-import { drawFloorTiling } from '../../../../../Rendering/BuildingBlockRenderer';
+import { GameState } from '../../../../../System/Logic/Engine/GameLogic';
+import { TILES, WALL_PANELS } from '../../../../../System/Building_Blocks/BlocksConstants';
+import { drawFloorTiling } from '../../../../../System/Visuals/Rendering/BuildingBlockRenderer';
 
 export function drawGrandGym(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number) {
   const { gridX, gridY } = state;

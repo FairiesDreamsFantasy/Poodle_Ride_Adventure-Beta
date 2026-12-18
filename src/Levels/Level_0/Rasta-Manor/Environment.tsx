@@ -1,4 +1,4 @@
-import { GameState } from '../../../Logic/Engine/GameLogic';
+import { GameState } from '../../../System/Logic/Engine/GameLogic';
 import { drawFoyer } from './1st_Floor/Foyer/FoyerRenderer';
 import { drawRuggedPlayField } from './1st_Floor/Rugged_Play_Field/RuggedPlayFieldRenderer';
 import { drawSimulatedGardenArea } from './1st_Floor/Simulated_Garden_Area/SimulatedGardenAreaRenderer';
@@ -31,6 +31,10 @@ import { drawSidewalk } from '../../../World/Cities/City_parts/Sidewalk/Sidewalk
 import { drawStreet } from '../../../World/Cities/City_parts/Street/StreetRenderer';
 import { drawAdventureHouse } from '../../../Level_0/Adventure_House/AdventureHouseRenderer';
 import { drawAdventurePath } from '../../../Level_0/Adventure_Path/AdventurePathRenderer';
+import { drawPhilipsManorFrontPorch } from '../Philips_Manor/Front_Porch/PhilipsManorFrontPorchRenderer';
+import { drawPhilipsManorFoyer } from '../Philips_Manor/Foyer/PhilipsManorFoyerRenderer';
+import { drawPhilipsManorIndoorPlayground } from '../Philips_Manor/Indoor_Playground/PhilipsManorIndoorPlaygroundRenderer';
+import { drawPhilipsManorLand, drawPhilipsManorOutdoor } from '../Philips_Manor/PhilipsManorEnvironmentRenderer';
 
 import { drawSocaPath } from '../../../Level_1/Allisons_Manor/Soca_Path/SocaPath';
 import { drawAllisonsPorch } from '../../Level_1/Allisons_Manor/Manor/Porch/PorchRenderer';
@@ -196,6 +200,24 @@ export function drawEnvironment(ctx: CanvasRenderingContext2D, width: number, he
     case 'Suburb':
     case 'OpenTrench':
       drawAdventurePath(ctx, width, height, state, time);
+      break;
+    case 'PhilipsManorLand':
+    case 'PhilipsManorSouthLand':
+      drawPhilipsManorLand(ctx, width, height, state);
+      break;
+    case 'PhilipsManorFrontPorch':
+      drawPhilipsManorFrontPorch(ctx, width, height, state);
+      break;
+    case 'PhilipsManorFoyer':
+      drawPhilipsManorFoyer(ctx, width, height, state);
+      break;
+    case 'PhilipsManorIndoorPlayground':
+      drawPhilipsManorIndoorPlayground(ctx, width, height, state);
+      break;
+    case 'PhilipsManorSidewalk':
+    case 'PhilipsManorNorthSidewalk':
+    case 'PhilipsManorStreet':
+      drawPhilipsManorOutdoor(ctx, width, height, state);
       break;
     case 'Soca_Path':
       drawSocaPath(ctx, width, height, state, time);

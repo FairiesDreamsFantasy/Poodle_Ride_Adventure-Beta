@@ -1,5 +1,5 @@
-import { Direction } from '../../../../../../Logic/Core/Types';
-import { TransitionResult } from '../../../../../../Logic/Engine/Transitions';
+import { Direction } from '../../../../../../System/Logic/Core/Types';
+import { TransitionResult } from '../../../../../../System/Logic/Engine/Transitions';
 
 export const handlePlaygroundEastArchways = (
   direction: Direction,

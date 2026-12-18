@@ -1,6 +1,6 @@
-import { Direction, GameState } from '../../../../../Logic/Core/Types';
-import { AREA_DIMENSIONS } from '../../../../../Logic/Core/Constants';
-import { TransitionResult } from '../../../../../Logic/Engine/Transitions';
+import { Direction, GameState } from '../../../../../System/Logic/Core/Types';
+import { AREA_DIMENSIONS } from '../../../../../System/Logic/Core/Constants';
+import { TransitionResult } from '../../../../../System/Logic/Engine/Transitions';
 import { TO_ARCADE_X_MIN, TO_ARCADE_X_MAX, TO_DRESSAGE_Y_MIN, TO_DRESSAGE_Y_MAX } from '../../../1st_Floor/The_Grand_Gym/GymConstants';
 
 export const handleGymTransitions = (

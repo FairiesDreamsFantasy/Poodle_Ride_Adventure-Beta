@@ -1,5 +1,5 @@
-import { Direction, GameState } from '../../../../../../Logic/Core/Types';
-import { TransitionResult } from '../../../../../../Logic/Engine/Transitions';
+import { Direction, GameState } from '../../../../../../System/Logic/Core/Types';
+import { TransitionResult } from '../../../../../../System/Logic/Engine/Transitions';
 import { DiagnosticManager } from '../../../../../../System/Diagnostics/DiagnosticManager';
 import {
   FOYER_FLOOR_WARP_Y_MIN,

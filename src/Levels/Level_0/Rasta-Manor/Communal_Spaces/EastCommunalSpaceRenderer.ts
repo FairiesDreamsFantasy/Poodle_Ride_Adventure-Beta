@@ -1,7 +1,7 @@
-import { GameState } from '../../../../Logic/Engine/GameLogic';
-import { TILES, BRICKS } from '../../../../Building_Blocks/BlocksConstants';
-import { drawFloorTiling } from '../../../../Rendering/BuildingBlockRenderer';
-import { AREA_DIMENSIONS } from '../../../../Logic/Core/Constants';
+import { GameState } from '../../../../System/Logic/Engine/GameLogic';
+import { TILES, BRICKS } from '../../../../System/Building_Blocks/BlocksConstants';
+import { drawFloorTiling } from '../../../../System/Visuals/Rendering/BuildingBlockRenderer';
+import { AREA_DIMENSIONS } from '../../../../System/Logic/Core/Constants';
 
 export function drawEastCommunalSpace(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number) {
   const { gridX, gridY } = state;

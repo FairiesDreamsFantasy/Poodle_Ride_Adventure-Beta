@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { GameState } from '../../Logic/Core/Types';
-import { InventoryItem } from '../../Logic/Inventory/InventoryLogic';
+import { GameState } from '../../System/Logic/Core/Types';
+import { InventoryItem } from '../../System/Logic/Inventory/InventoryLogic';
 import { Heart, Coins, X } from 'lucide-react';
 
 interface InventoryManagerProps {

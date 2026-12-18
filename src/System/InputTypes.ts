@@ -1,4 +1,4 @@
-import { GameState } from '../Logic/GameLogic';
+import { GameState } from './Logic/GameLogic';
 
 export type { GameState };
 

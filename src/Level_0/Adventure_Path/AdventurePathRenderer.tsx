@@ -1,5 +1,5 @@
-import { GameState, AREA_DIMENSIONS } from '../../Logic/Engine/GameLogic';
-import { drawGarden } from "../../Logic/Garden/GardenRenderer";
+import { GameState, AREA_DIMENSIONS } from '../../System/Logic/Engine/GameLogic';
+import { drawGarden } from "../../System/Logic/Garden/GardenRenderer";
 
 /**
  * ADVENTURE PATH RENDERER

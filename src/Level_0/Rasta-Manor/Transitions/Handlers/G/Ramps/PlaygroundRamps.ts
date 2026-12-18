@@ -1,6 +1,6 @@
-import { Direction } from '../../../../../../Logic/Core/Types';
-import { AREA_DIMENSIONS } from '../../../../../../Logic/Core/Constants';
-import { TransitionResult } from '../../../../../../Logic/Engine/Transitions';
+import { Direction } from '../../../../../../System/Logic/Core/Types';
+import { AREA_DIMENSIONS } from '../../../../../../System/Logic/Core/Constants';
+import { TransitionResult } from '../../../../../../System/Logic/Engine/Transitions';
 import {
   PLAYGROUND_WARP_X_MIN_SKY as PLAYGROUND_WARP_X_MIN,
   PLAYGROUND_WARP_Y_LOW_MIN,

@@ -21,12 +21,12 @@ This document provides an overview of the folder structure and files for the Poo
     *   **`Foyer/`**: Logic and collision detection for the Foyer.
     *   **`Garden/`**: Logic and collision detection for the Garden.
     *   **`Porch/`**: Logic and collision detection for the Porch.
-*   **`Obstacles/`**: Logic for generating, managing, and detecting collisions with obstacles.
-*   **`Physics/`**: Code handling movement physics, acceleration, deceleration, and jumping.
-*   **`Sound/`**: The `SoundManager` and related audio assets/logic.
+*   **`System/Building_Blocks/Obstacles/`**: Logic for generating, managing, and detecting collisions with obstacles.
+*   **`System/Visuals/Physics/`**: Code handling movement physics, acceleration, deceleration, and jumping.
+*   **`System/Sound/`**: The `SoundManager` and related audio assets/logic.
 *   **`State/`**: State management, including level progress, memory, and scoring.
 *   **`System/`**: System-level utilities and configurations.
 
 ## Main Entry Point
 
-*   **`src/Play_Area/PoodleRideAdventure.tsx`**: The main React component that ties everything together, initializes the game state, and renders the UI and canvas.
+*   **`src/System/UI/Play_Area/PoodleRideAdventure.tsx`**: The main React component that ties everything together, initializes the game state, and renders the UI and canvas.

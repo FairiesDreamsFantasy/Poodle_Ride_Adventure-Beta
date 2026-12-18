@@ -1,4 +1,4 @@
-import { GameState } from '../../../../../Logic/Engine/GameLogic';
+import { GameState } from '../../../../../System/Logic/Engine/GameLogic';
 
 /**
  * ALLISON'S MANOR ROOFTOP GARDEN RENDERER

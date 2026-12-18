@@ -1,7 +1,7 @@
 
 import React from 'react';
-import { AREA_DIMENSIONS } from '../../../../../../Logic/Core/Constants/Dimensions';
-import { drawGrandTapestry } from '../../../../../../Obstacles/ObstacleRenderer';
+import { AREA_DIMENSIONS } from '../../../../../../System/Logic/Core/Constants/Dimensions';
+import { drawGrandTapestry } from '../../../../../../System/Building_Blocks/Obstacles/ObstacleRenderer';
 
 interface RestaurantRendererProps {
   ctx: CanvasRenderingContext2D;

@@ -1,4 +1,4 @@
-import { GameState } from '../../../../../Logic/Engine/GameLogic';
+import { GameState } from '../../../../../System/Logic/Engine/GameLogic';
 import { SPECTATOR_WIDTH, SPECTATOR_HEIGHT, WALKWAY_WIDTH, BENCH_WIDTH } from './SpectatorAreaConstants';
 
 export function drawSpectatorArea(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number) {

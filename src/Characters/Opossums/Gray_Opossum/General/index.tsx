@@ -1,0 +1,5 @@
+/** GRAY OPOSSUM GENERAL DATA */
+export const GRAY_OPOSSUM_CONSTANTS = {
+  NAME: 'Gray Opossum',
+  BODY_COLOR: '#888888'
+};

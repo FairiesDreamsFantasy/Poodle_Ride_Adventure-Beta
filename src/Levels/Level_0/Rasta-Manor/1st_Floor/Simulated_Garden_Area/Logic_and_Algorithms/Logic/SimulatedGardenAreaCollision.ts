@@ -1,4 +1,4 @@
-import { AREA_DIMENSIONS } from '../../../../../../../Logic/Core/Constants';
+import { AREA_DIMENSIONS } from '../../../../../../../System/Logic/Core/Constants';
 
 export function handleSimulatedGardenAreaCollision(
   nextX: number,

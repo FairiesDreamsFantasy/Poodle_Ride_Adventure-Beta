@@ -1,0 +1,2 @@
+/** ABIGAIL POLYGON ANIMATIONS */
+export const ABIGAIL_POLYGONS = {};

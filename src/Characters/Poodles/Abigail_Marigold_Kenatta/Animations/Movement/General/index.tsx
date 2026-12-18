@@ -1,0 +1,2 @@
+/** ABIGAIL MOVEMENT GENERAL */
+export const ABIGAIL_MOVE_GENERAL = {};

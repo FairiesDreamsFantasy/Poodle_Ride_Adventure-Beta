@@ -1,6 +1,6 @@
-import { GameState, AREA_DIMENSIONS } from '../../../../Logic/Engine/GameLogic';
-import { TILES } from '../../../../Building_Blocks/BlocksConstants';
-import { drawFloorTiling } from '../../../../Rendering/BuildingBlockRenderer';
+import { GameState, AREA_DIMENSIONS } from '../../../../System/Logic/Engine/GameLogic';
+import { TILES } from '../../../../System/Building_Blocks/BlocksConstants';
+import { drawFloorTiling } from '../../../../System/Visuals/Rendering/BuildingBlockRenderer';
 import { drawEastHouse, drawWestHouse } from '../Exterior/MiniManorRenderer';
 
 /**

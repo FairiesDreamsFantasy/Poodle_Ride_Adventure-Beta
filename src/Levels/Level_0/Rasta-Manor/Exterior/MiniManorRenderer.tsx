@@ -1,4 +1,4 @@
-import { GameState } from '../../../../Logic/Core/Types';
+import { GameState } from '../../../../System/Logic/Core/Types';
 
 export function drawMiniManor(ctx: CanvasRenderingContext2D, x: number, y: number, scale: number, time: number) {
   ctx.save();

@@ -1,6 +1,6 @@
-import { Direction } from '../../../../../Logic/Engine/GameLogic';
-import { AREA_DIMENSIONS } from '../../../../../Logic/Core/Constants';
-import { TransitionResult } from '../../../../../Logic/Engine/Transitions';
+import { Direction } from '../../../../../System/Logic/Engine/GameLogic';
+import { AREA_DIMENSIONS } from '../../../../../System/Logic/Core/Constants';
+import { TransitionResult } from '../../../../../System/Logic/Engine/Transitions';
 import { handlePlaygroundEastArchways } from './Archways/EastArchways';
 import { handlePlaygroundRamps } from './Ramps/PlaygroundRamps';
 

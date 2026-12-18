@@ -1,6 +1,6 @@
-import { GameState } from '../../../../../Logic/Engine/GameLogic';
-import { TILES, BRICKS, METAL_BARS, GLASS_BLOCKS } from '../../../../../Building_Blocks/BlocksConstants';
-import { drawFloorTiling, drawBuildingBlock } from '../../../../../Rendering/BuildingBlockRenderer';
+import { GameState } from '../../../../../System/Logic/Engine/GameLogic';
+import { TILES, BRICKS, METAL_BARS, GLASS_BLOCKS } from '../../../../../System/Building_Blocks/BlocksConstants';
+import { drawFloorTiling, drawBuildingBlock } from '../../../../../System/Visuals/Rendering/BuildingBlockRenderer';
 import { DRESSAGE_WIDTH, DRESSAGE_HEIGHT } from '../../../../../Level_0/Rasta-Manor/1st_Floor/Narrow_Dressage_Gym/DressageConstants';
 
 export function drawDressageGym(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number) {

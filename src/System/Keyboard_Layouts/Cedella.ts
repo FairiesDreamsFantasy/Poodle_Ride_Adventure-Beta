@@ -33,7 +33,7 @@ export const handleCedellaMovement = (ctx: InputContext): InputHandlerResult => 
   let isStrafeLeft = false;
   let isStrafeRight = false;
 
-  if (gameState.isStrafingEnabled) {
+  if (gameState.isStrafingEnabled || gameState.playMode === 'Linear') {
     isStrafeLeft = isLeftArrow || isJoystickLeft;
     isStrafeRight = isRightArrow || isJoystickRight;
   } else {

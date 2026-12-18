@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Volume2, VolumeX, Bell, Monitor, ChevronDown, Check, Activity, Music, Compass, Keyboard, ArrowLeft, Menu, X } from 'lucide-react';
-import { GameState } from '../Logic/Engine/GameLogic';
+import { Volume2, VolumeX, Bell, Monitor, ChevronDown, Check, Activity, Music, Compass, Keyboard, ArrowLeft, Menu, X, Settings } from 'lucide-react';
+import { GameState } from '../System/Logic/Engine/GameLogic';
 import { SynthMode, BitMode } from '../types';
 
 interface TopMenuBarProps {
@@ -16,6 +16,7 @@ interface TopMenuBarProps {
   onToggleCoordinates: () => void;
   showGrid: boolean;
   onToggleGrid: () => void;
+  onOpenSettings: () => void;
   onBack: () => void;
 }
 
@@ -32,6 +33,7 @@ export const TopMenuBar: React.FC<TopMenuBarProps> = ({
   onToggleCoordinates,
   showGrid,
   onToggleGrid,
+  onOpenSettings,
   onBack
 }) => {
   const [activeMenu, setActiveMenu] = useState<'notifications' | 'visual' | 'synth' | 'keyboard' | null>(null);
@@ -58,7 +60,7 @@ export const TopMenuBar: React.FC<TopMenuBarProps> = ({
   }
 
   return (
-    <div className="fixed top-0 left-0 w-full bg-black text-white z-50 border-b border-zinc-800 font-sans select-none animate-in slide-in-from-top duration-300 my-[3%]">
+    <div className="fixed top-0 left-0 w-full bg-black text-white z-50 border-b border-zinc-800 font-sans animate-in slide-in-from-top duration-300 my-[3%]">
       <div className="h-12 flex items-center justify-between px-4">
         {/* Left Side: Back Button & Game Info */}
         <div className="flex items-center gap-4 overflow-hidden">
@@ -303,7 +305,7 @@ export const TopMenuBar: React.FC<TopMenuBarProps> = ({
           >
             <Compass size={18} />
           </button>
-
+          
           {/* Mute Toggle */}
           <button 
             onClick={onToggleMute}

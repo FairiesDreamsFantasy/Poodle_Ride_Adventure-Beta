@@ -119,7 +119,7 @@ async function startServer() {
       // 3. Generate ZIP via streaming
       res.set({
         "Content-Type": "application/zip",
-        "Content-Disposition": `attachment; filename="${folderName}_Production.zip"`,
+        "Content-Disposition": `attachment; filename="Poodle_Ride_Adventure_Beta.zip"`,
         "Cache-Control": "no-cache"
       });
 
@@ -135,13 +135,13 @@ async function startServer() {
 
       archive.pipe(res);
 
-      // Add contents of build folder directly into the folderName subfolder in ZIP
-      archive.directory(buildPath, folderName);
+      // Add contents of build folder directly into the Beta subfolder in ZIP
+      archive.directory(buildPath, 'Beta');
 
       // 4. Add README.md if it exists
       const readmePath = path.join(process.cwd(), 'README.md');
       if (fs.existsSync(readmePath)) {
-        archive.file(readmePath, { name: `${folderName}/README.md` });
+        archive.file(readmePath, { name: 'Beta/README.md' });
       }
 
       await archive.finalize();

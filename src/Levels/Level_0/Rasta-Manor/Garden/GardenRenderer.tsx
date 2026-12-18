@@ -1,6 +1,6 @@
-import { GameState, AREA_DIMENSIONS, GRID_SIZE } from "../../../../Logic/Engine/GameLogic";
-import { drawTable, drawBench, drawFence, drawDoors } from '../../../../Logic/Garden/GardenObjects';
-import { drawRailwayEffect } from '../../../../Algorithms/Graphical_Algorithms/Tarsis_Effects/TarsisEffectsList';
+import { GameState, AREA_DIMENSIONS, GRID_SIZE } from "../../../../System/Logic/Engine/GameLogic";
+import { drawTable, drawBench, drawFence, drawDoors } from '../../../../System/Logic/Garden/GardenObjects';
+import { drawRailwayEffect } from '../../../../System/Algorithms/Graphical_Algorithms/Tarsis_Effects/TarsisEffectsList';
 
 export function drawGarden(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number) {
   const horizon = height / 2;

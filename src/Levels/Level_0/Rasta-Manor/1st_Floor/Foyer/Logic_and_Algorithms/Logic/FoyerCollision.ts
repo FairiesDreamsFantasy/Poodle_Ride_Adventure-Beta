@@ -11,8 +11,8 @@ import {
   CELLAR_FLOOR_WARP_Y_MIN, CELLAR_FLOOR_WARP_Y_MAX,
   CELLAR_B1_WARP_Y_MIN, CELLAR_B1_WARP_Y_MAX
 } from '../../../../../../../Level_0/Rasta-Manor/1st_Floor/Foyer/FoyerConstants';
-import { FOYER_DESCRIPTIONS } from '../../../../../../../Description_List/F/Foyer';
-import { FOYER_OBSTACLES } from '../../../../../../../Logic/Engine/O/Obstacles';
+import { FOYER_DESCRIPTIONS } from '../../../../../../../System/Sound/Description_List/F/Foyer';
+import { FOYER_OBSTACLES } from '../../../../../../../System/Logic/Engine/O/Obstacles';
 
 export const handleFoyerCollision = (
   gridX: number,

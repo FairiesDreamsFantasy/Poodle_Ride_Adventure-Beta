@@ -2,7 +2,7 @@ import { InputContext, InputHandlerResult } from './InputTypes';
 import { handleCedellaJoystick } from './Emulated_Joystick/JoystickLogic';
 import { handleCedellaMovement } from './Keyboard_Layouts/Cedella';
 import { handleArdenDenisMovement } from './Keyboard_Layouts/ArdenDenis';
-import { MOVE_COOLDOWN } from '../Logic/GameLogic';
+import { MOVE_COOLDOWN } from './Logic/GameLogic';
 
 export const handleMovementInput = (ctx: InputContext, lastReactUpdateTime: number): InputHandlerResult => {
   const { gameState, time, keysPressed, moveForward, rotate, announceToScreenReader } = ctx;
@@ -15,11 +15,13 @@ export const handleMovementInput = (ctx: InputContext, lastReactUpdateTime: numb
   }
 
   // 2. Handle Movement Logic
-  let cooldown = MOVE_COOLDOWN;
+  const isPony = gameState.ridingAnimal === 'Pink Pony' || gameState.ridingAnimal === 'pony' || gameState.ridingAnimal === 'Pony';
+  const baseCooldown = isPony ? 500 : MOVE_COOLDOWN;
+  let cooldown = baseCooldown;
   if (gameState.targetSpeed > 0) {
-    cooldown = Math.max(50, MOVE_COOLDOWN - (gameState.targetSpeed / 300) * 200);
+    cooldown = Math.max(50, baseCooldown - (gameState.targetSpeed / 300) * 200);
   } else if (gameState.targetSpeed < 0) {
-    cooldown = Math.min(500, MOVE_COOLDOWN + (Math.abs(gameState.targetSpeed) / 150) * 250);
+    cooldown = Math.min(600, baseCooldown + (Math.abs(gameState.targetSpeed) / 150) * 250);
   }
 
   if (time - ctx.lastMoveTime > cooldown && !gameState.isAutomated) {

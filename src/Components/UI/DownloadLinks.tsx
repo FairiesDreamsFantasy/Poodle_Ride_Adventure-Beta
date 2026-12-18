@@ -12,11 +12,11 @@ export const DownloadLinks: React.FC = () => {
         Download Source Code
       </a>
       <a 
-        href="./Poodle_Ride_Adventure.zip" 
+        href="/api/download-production" 
         className="flex items-center gap-2 px-6 py-3 bg-stone-800 hover:bg-stone-700 text-white rounded-xl text-[10px] font-bold uppercase tracking-widest border border-white/10 transition-all group"
       >
         <Download className="w-4 h-4 text-pink-500 group-hover:scale-110 transition-transform" />
-        Download Production Build
+        Download Beta Production Build (Poodle_Ride_Adventure_Beta.zip)
       </a>
     </div>
   );

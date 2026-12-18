@@ -1,4 +1,4 @@
-import { GameState } from "../../../../../Logic/Engine/GameLogic";
+import { GameState } from "../../../../../System/Logic/Engine/GameLogic";
 
 export function drawWindowViews(ctx: CanvasRenderingContext2D, width: number, height: number, state: GameState, time: number, cstDate: Date) {
   const day = cstDate.getDay(); // 0=Sun, 1=Mon, ...

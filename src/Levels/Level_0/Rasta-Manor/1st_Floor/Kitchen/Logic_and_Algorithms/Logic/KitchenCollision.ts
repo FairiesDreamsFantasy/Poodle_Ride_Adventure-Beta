@@ -1,5 +1,5 @@
-import { AREA_DIMENSIONS } from "../../../../../../../Logic/Core/Constants";
-import { KITCHEN_DESCRIPTIONS } from "../../../../../../../Description_List/K/Kitchen";
+import { AREA_DIMENSIONS } from "../../../../../../../System/Logic/Core/Constants";
+import { KITCHEN_DESCRIPTIONS } from "../../../../../../../System/Sound/Description_List/K/Kitchen";
 
 export function handleKitchenCollision(nextX: number, nextY: number) {
   let isBlocked = false;

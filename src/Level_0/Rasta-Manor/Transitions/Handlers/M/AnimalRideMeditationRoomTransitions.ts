@@ -1,6 +1,6 @@
 import { Direction } from '../../../../../types';
-import { AREA_DIMENSIONS } from '../../../../../Logic/Core/Constants';
-import { TransitionResult } from '../../../../../Logic/Engine/Transitions';
+import { AREA_DIMENSIONS } from '../../../../../System/Logic/Core/Constants';
+import { TransitionResult } from '../../../../../System/Logic/Engine/Transitions';
 
 export const handleAnimalRideMeditationRoomTransitions = (
   nextX: number,

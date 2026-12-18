@@ -1,5 +1,5 @@
-import { GARDEN_OBSTACLES } from "../../../../../../Logic/Engine/O/Obstacles";
-import { GARDEN_DESCRIPTIONS } from "../../../../../../Description_List/G/Garden";
+import { GARDEN_OBSTACLES } from "../../../../../../System/Logic/Engine/O/Obstacles";
+import { GARDEN_DESCRIPTIONS } from "../../../../../../System/Sound/Description_List/G/Garden";
 
 export const handleGardenCollision = (
   nextX: number,

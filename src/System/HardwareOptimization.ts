@@ -26,7 +26,28 @@ export function detectHardwareProfile(): HardwareProfile {
 }
 
 export function applyLegacyConstraints(ctx: CanvasRenderingContext2D) {
-  // Disable expensive features on legacy systems
+  // Disable expensive scaling and smoothing on potential low-spec nodes
   ctx.imageSmoothingEnabled = false;
-  // Skip complex shadows or gradients if needed
+  
+  // If the device is detected as legacy (low RAM or mobile iPad/iPhone), 
+  // stub shadow properties on the context to completely bypass expensive multi-pass Gaussian blur cycles.
+  try {
+    const profile = detectHardwareProfile();
+    if (profile.isLegacy) {
+      Object.defineProperty(ctx, 'shadowBlur', {
+        get: () => 0,
+        set: () => {},
+        configurable: true
+      });
+      Object.defineProperty(ctx, 'shadowColor', {
+        get: () => 'transparent',
+        set: () => {},
+        configurable: true
+      });
+    }
+  } catch (e) {
+    // Graceful fallback if browser engine restricts redefining context properties
+    ctx.shadowColor = 'transparent';
+    ctx.shadowBlur = 0;
+  }
 }

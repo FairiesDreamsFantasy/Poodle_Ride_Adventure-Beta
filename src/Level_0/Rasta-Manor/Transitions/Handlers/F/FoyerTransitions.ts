@@ -1,6 +1,6 @@
-import { Direction, GameState } from '../../../../../Logic/Core/Types';
-import { AREA_DIMENSIONS } from '../../../../../Logic/Core/Constants';
-import { TransitionResult } from '../../../../../Logic/Engine/Transitions';
+import { Direction, GameState } from '../../../../../System/Logic/Core/Types';
+import { AREA_DIMENSIONS } from '../../../../../System/Logic/Core/Constants';
+import { TransitionResult } from '../../../../../System/Logic/Engine/Transitions';
 import { handleFrontDoorTransition } from './Archways/FrontDoor';
 import { handleSouthDoorTransition } from './Archways/SouthDoor';
 import { handleWestArchwayTransitions } from './Archways/WestArchways';

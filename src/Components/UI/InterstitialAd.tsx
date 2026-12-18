@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, Clock, ExternalLink, Heart, DollarSign, Gift } from 'lucide-react';
-import { speak } from '../../Sound/ttsService';
+import { speak } from '../../System/Sound/ttsService';
 
 interface InterstitialAdProps {
   onClose: () => void;

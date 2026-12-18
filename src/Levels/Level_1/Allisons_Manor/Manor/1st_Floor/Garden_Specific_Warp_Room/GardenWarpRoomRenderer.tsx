@@ -1,4 +1,4 @@
-import { GameState } from '../../../../../../Logic/Core/Types';
+import { GameState } from '../../../../../../System/Logic/Core/Types';
 import { GARDEN_WARP_ROOM_CONSTANTS as C } from './GardenWarpRoomConstants';
 
 /**

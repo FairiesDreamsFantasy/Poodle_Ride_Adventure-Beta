@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import PoodleRideAdventure from './Play_Area/PoodleRideAdventure';
+import PoodleRideAdventure from './System/UI/Play_Area/PoodleRideAdventure';
 
-import { DownloadsView } from './UI/Downloads/DownloadsView';
+import { DownloadsView } from './System/UI/Downloads/DownloadsView';
 
 export default function App() {
   const [view, setView] = useState<'main' | 'downloads'>('main');

@@ -1,4 +1,4 @@
-import { GameState, GRID_SIZE } from '../../../../Logic/Engine/GameLogic';
+import { GameState, GRID_SIZE } from '../../../../System/Logic/Engine/GameLogic';
 
 export function drawRuggedPlayField(ctx: CanvasRenderingContext2D, width: number, height: number, horizon: number, state: GameState) {
   // Floor (Ceramic tiles with forest floor theme)
